@@ -14,7 +14,9 @@ Self-taught. I like simple solutions to complicated problems, and given two fixe
 
 ### Research preprints and packages
 
-These are unrefereed preprints. Human peer review and external priority verification have not occurred. AI systems assisted with proof exploration, adversarial auditing, verification code, and editing, and I take full responsibility for all claims and proofs.
+[What can the evidence tell us?](https://github.com/chrisblaschke/research) is a guide to independent research in math and computer science. Start with two examples: how changing the frequencies of six possible outcomes can rule out a causal model, and how two models can match two studies' reports exactly yet favor opposite treatments. Each example includes tables you can check by hand and a short Python script.
+
+These are unrefereed preprints. Human peer review and external priority verification have not occurred. AI systems contributed to the research, developed proofs, wrote code and drafted manuscripts. I take full responsibility for all claims and proofs.
 
 - [nary-causal-hypergraphs](https://github.com/chrisblaschke/nary-causal-hypergraphs) (`v1.0.0`, [Zenodo](https://doi.org/10.5281/zenodo.24771030)): umbrella hub and open barriers compendium for the four Dec 3, 2026 releases below.
 - [causal-latent-hyperedges](https://github.com/chrisblaschke/causal-latent-hyperedges) (`v1.0.0`, [Zenodo](https://doi.org/10.5281/zenodo.24771020)): 28-page preprint settling the three remaining four-node Table III mDAGs (`G_e`, `G_f`, `G_g`), confirming Henson-Lal-Pusey necessity through four observed nodes, refuting Ansanelli-Wolfe-Spekkens Conjectures 1 and 3, and proving `tau(2) = 1`, `tau(m) = 2` (`m >= 3`), and calibrated two-read resolution (`k_obs = 3`), with exact CPU checks in CI.
