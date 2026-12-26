@@ -1,0 +1,40 @@
+name: Update the research list
+
+# Weekly, after the research guide updates itself. Uses the guide's script and list of works.
+on:
+  schedule:
+    - cron: '53 10 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/update.yml]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: update
+
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: chrisblaschke/research
+          path: .guide
+          persist-credentials: false
+      - run: python3 .guide/scripts/update.py --profile README.md
+      - run: |
+          git diff --quiet README.md && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update the research list' README.md
+          git push
+      # GitHub pauses schedules after 60 quiet days. Re-enabling the workflow resets the clock.
+      - run: gh workflow enable update.yml --repo "$GITHUB_REPOSITORY"
+        if: always() && github.event_name == 'schedule'
