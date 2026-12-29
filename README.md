@@ -6,7 +6,7 @@ Self-taught. I like simple solutions to complicated problems, and given two fixe
 
 ### What I build
 
-- ax0s-memory and custom apps for MSPs and the businesses they serve. Public test rig: [ax0s-bench](https://github.com/ax0s-io/ax0s-bench), August 2026 self-run evaluations.
+- ax0s-memory and custom apps for MSPs and the businesses they serve. Public test rig: [ax0s-bench](https://github.com/chrisblaschke/ax0s-bench), August 2026 self-run evaluations.
 - [t3code-upstream](https://github.com/chrisblaschke/t3code-upstream/tree/pi): my fork of T3 Code that runs Pi across my Ubuntu boxes. T3 Code and Pi are other people's projects.
 - [ax0s-web-retrieval](https://github.com/chrisblaschke/ax0s-web-retrieval): self-hosted search that lets agents read web pages and pull out specific fields.
 - [wirecall](https://github.com/chrisblaschke/wirecall): a command-line tool for looking up public profiles, job listings and mail routing.
